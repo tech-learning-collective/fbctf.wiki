@@ -4,4 +4,4 @@
 
 This section describes a suggested configuration for Tech Learning Collective events that are run with FBCTF. These changes must be made using the account of a logged in administrator.
 
-1. Change the Language to "`TechLearningCollective`" to load the custom language file. This changes text such as "conquer the world" to "liberate the world."
+1. Change the Language to "`techlearningcollective`" to load the custom language file. This changes text such as "conquer the world" to "liberate the world."
